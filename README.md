@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ASTU Study Companion
 
 An AI-powered study assistant that helps ASTU students understand their study materials using RAG.
@@ -15,3 +16,6 @@ An AI-powered study assistant that helps ASTU students understand their study ma
 
 ## Project Status
 Currently in development.
+=======
+# ASTU_Study_Companion
+>>>>>>> origin/main
